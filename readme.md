@@ -1,6 +1,6 @@
-Fastor CRM Backend
+CRM Backend
 
-A backend system built for Fastor’s Customer Relationship Management (CRM) platform.
+A backend system built for Customer Relationship Management (CRM) platform.
 Developed as part of the Fastor Final Round Node.js Developer Assignment.
 
 Overview
